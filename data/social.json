@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "users": [
+    {
+      "id": "seed_alex",
+      "handle": "alex",
+      "displayName": "Alex R.",
+      "gradYear": 2027,
+      "bio": "If you see this, the demo seed loaded. Make your own account in Settings.",
+      "color": "#ffbf3c",
+      "createdAt": 1711500000000,
+      "following": ["seed_sam"],
+      "followers": []
+    },
+    {
+      "id": "seed_sam",
+      "handle": "sam",
+      "displayName": "Sam K.",
+      "gradYear": 2028,
+      "bio": "Saint Social is basically a student Twitter. Keep it kind.",
+      "color": "#7dd3fc",
+      "createdAt": 1712500000000,
+      "following": [],
+      "followers": ["seed_alex"]
+    }
+  ],
+  "posts": [
+    {
+      "id": "seed_post_1",
+      "authorId": "seed_sam",
+      "authorHandle": "sam",
+      "authorDisplayName": "Sam K.",
+      "authorColor": "#7dd3fc",
+      "text": "Welcome to Saint Social. Post updates, follow friends, and keep it student-only.",
+      "createdAt": 1715000000000,
+      "likeIds": [],
+      "media": [],
+      "replyToId": null
+    },
+    {
+      "id": "seed_post_2",
+      "authorId": "seed_alex",
+      "authorHandle": "alex",
+      "authorDisplayName": "Alex R.",
+      "authorColor": "#ffbf3c",
+      "text": "Create your own account to get started. This demo uses JSON seed data + browser storage.",
+      "createdAt": 1716000000000,
+      "likeIds": [],
+      "media": [],
+      "replyToId": null
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#1f6f3d" />
+    <meta name="description" content="Saint Social: a student-only social feed." />
+    <title>Saint Social</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%231f6f3d' d='M32 2l8 16 18 3-13 13 3 18-16-8-16 8 3-18L6 21l18-3z'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="assets/styles.css" />
+    <script defer src="assets/app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div id="app" class="app">
+      <header class="topbar">
+        <div class="brand">
+          <div class="logo" aria-hidden="true">SS</div>
+          <div class="brand-text">
+            <div class="brand-name">Saint Social</div>
+            <div class="brand-tag">student-only microblog</div>
+          </div>
+        </div>
+        <div class="topbar-actions" id="topbarActions"></div>
+      </header>
+
+      <div class="shell">
+        <nav class="nav" aria-label="Primary" id="nav"></nav>
+
+        <main id="main" class="main" tabindex="-1">
+          <div id="route" class="route"></div>
+        </main>
+
+        <aside class="aside" aria-label="Sidebar">
+          <div class="panel" id="whoPanel"></div>
+          <div class="panel subtle">
+            <div class="panel-title">Student-Only</div>
+            <p class="muted">
+              Saint Social is meant for students, not teachers. For a real deployment, you’ll want
+              a real login system (school SSO) and moderation tools.
+            </p>
+          </div>
+        </aside>
+      </div>
+
+      <footer class="footer">
+        <span class="muted">JSON seed backend + browser storage.</span>
+      </footer>
+    </div>
+  </body>
+</html>

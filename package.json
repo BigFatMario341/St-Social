@@ -1,0 +1,14 @@
+{
+  "name": "saint-social",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "netlify dev"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  },
+  "devDependencies": {
+    "netlify-cli": "^22.10.1"
+  }
+}
